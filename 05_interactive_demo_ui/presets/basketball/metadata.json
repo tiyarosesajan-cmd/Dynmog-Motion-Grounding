@@ -1,0 +1,22 @@
+{
+  "preset_name": "basketball",
+  "label": "Sports Action: Basketball Skills",
+  "video_id": "9KhJO4UloIE_0404_0414",
+  "exp_id": "1",
+  "question": "Who uses the basketball to show his great sports skills?",
+  "answer": "The man in white",
+  "q_type": "Causal",
+  "action_start_sec": 3.5,
+  "action_end_sec": 10.0,
+  "total_duration_sec": 10.0,
+  "used_fallback": false,
+  "sample_indices": [
+    0,
+    47,
+    53,
+    55,
+    59
+  ],
+  "input_video": "presets/basketball/input.mp4",
+  "annotated_video": "presets/basketball/annotated.mp4"
+}

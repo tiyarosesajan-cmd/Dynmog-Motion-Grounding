@@ -1,0 +1,22 @@
+{
+  "preset_name": "girl_book",
+  "label": "Reading Action: Little Girl Reading Book",
+  "video_id": "gReGmQwSEu0_0812_0816",
+  "exp_id": "1",
+  "question": "Who flips the pages of a book while standing?",
+  "answer": "The little girl",
+  "q_type": "Descriptive",
+  "action_start_sec": 2.0,
+  "action_end_sec": 3.8333333333333335,
+  "total_duration_sec": 4.0,
+  "used_fallback": true,
+  "sample_indices": [
+    0,
+    12,
+    20,
+    22,
+    23
+  ],
+  "input_video": "presets/girl_book/input.mp4",
+  "annotated_video": "presets/girl_book/annotated.mp4"
+}

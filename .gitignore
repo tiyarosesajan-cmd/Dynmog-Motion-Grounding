@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Model weights and large artifacts
+checkpoints/*
+!checkpoints/README.md
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.ckpt
+*.npz
+
+# Data and predictions
+data/*
+!data/README.md
+outputs/*
+!outputs/README.md
+
+# Demo scratch and videos
+05_interactive_demo_ui/temp/
+*.mp4
+*.mov
+*.avi
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

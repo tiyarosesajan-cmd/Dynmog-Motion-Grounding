@@ -1,0 +1,22 @@
+{
+  "preset_name": "cat_screen",
+  "label": "Playful Action: Cat Tracking Laptop Screen",
+  "video_id": "EtH9Yllzjcc_0055_0100",
+  "exp_id": "1",
+  "question": "Who moves around the laptop screen to try and follow the squirrel that is on the laptop screen?",
+  "answer": "The cat",
+  "q_type": "Causal",
+  "action_start_sec": 0.0,
+  "action_end_sec": 5.0,
+  "total_duration_sec": 5.0,
+  "used_fallback": false,
+  "sample_indices": [
+    0,
+    2,
+    4,
+    13,
+    29
+  ],
+  "input_video": "presets/cat_screen/input.mp4",
+  "annotated_video": "presets/cat_screen/annotated.mp4"
+}

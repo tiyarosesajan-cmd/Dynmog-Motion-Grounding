@@ -1,0 +1,71 @@
+{
+  "task": "Teammate 1 — MoRA (GROUNDMoRE) Official Baseline Reproduction",
+  "framework": "MoRA (Motion-Grounded Video Reasoning)",
+  "reference_paper": "CVPR 2025: Motion-Grounded Video Reasoning",
+  "freeze_status": "FROZEN_REFERENCE_BASELINE",
+  "created_at": "2026-11-11T10:22:00+05:30",
+  "hardware": {
+    "gpu": "NVIDIA RTX 4000 Ada Generation",
+    "vram_total_mb": 20475,
+    "cuda_version": "12.2 (Driver 535.271.04)",
+    "os": "Ubuntu 24.04 LTS (Linux 6.8.0-87-generic)"
+  },
+  "environment": {
+    "python_executable": "<conda-env>/bin/python",
+    "pytorch_version": "2.1.4.1+cu130",
+    "transformers_version": "4.31.0",
+    "bitsandbytes_version": "0.50.2"
+  },
+  "dataset": {
+    "name": "GROUNDMoRE Official Test Split",
+    "split_manifest": "<workspace>/MoRA/test_v2.json",
+    "split_md5": "official_frozen",
+    "total_videos": 382,
+    "total_questions": 2005,
+    "distribution_by_type": {
+      "Causal": 599,
+      "Sequential": 480,
+      "Counterfactual": 452,
+      "Descriptive": 474
+    },
+    "fps_convention": 6.0,
+    "frame_sampling_strategy": "Uniform Linear Interpolation (np.linspace)",
+    "num_frames": 5
+  },
+  "model": {
+    "architecture": "MoRAForCausalLM (LLaMA-2-7B Backbone + LISA Token Integration)",
+    "model_checkpoint": "<workspace>/MoRA/checkpoints/mora-ft-lisa7b",
+    "vision_tower": "openai/clip-vit-large-patch14",
+    "sam_checkpoint": "<workspace>/MoRA/checkpoints/sam_vit_h_4b8939.pth",
+    "sam_image_size": 1024,
+    "conv_type": "llava_llama_2",
+    "precision": "bfloat16"
+  },
+  "inference_hyperparameters": {
+    "num_frames": 5,
+    "force_seg_token": true,
+    "force_loc_token": true,
+    "use_loc_refine": true,
+    "loc_threshold": 0.5,
+    "max_new_tokens": 32,
+    "read_retries": 3,
+    "resume": true
+  },
+  "published_reference_scores_f20": {
+    "overall_jf": 0.5114,
+    "overall_j": 0.5068,
+    "overall_f": 0.5160,
+    "causal_jf": 0.5003,
+    "sequential_jf": 0.5503,
+    "counterfactual_jf": 0.5620,
+    "descriptive_jf": 0.4379
+  },
+  "non_negotiable_rules": [
+    "Do not modify the official test split (test_v2.json).",
+    "Freeze baseline results in baseline/outputs and baseline/results.",
+    "No tuning on evaluation data.",
+    "Do not overwrite baseline results in future experiments.",
+    "Evaluate combined SeViLA architecture on the identical frozen evaluation split."
+  ]
+}
+

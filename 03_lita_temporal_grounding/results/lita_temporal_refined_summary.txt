@@ -1,0 +1,13 @@
+===========================================================================
+SEVILA + LITA + MORA FULL DATASET EVALUATION (WITH LITA TEMPORAL REFINEMENT)
+===========================================================================
+Total Samples Evaluated     : 2005 / 2005
+Overall J&F (Average)       : 0.5567
+Overall J (Jaccard Index)   : 0.5500
+Overall F (F-measure)       : 0.5633
+---------------------------------------------------------------------------
+Causal J&F                  : 0.5442 (N=599)
+Sequential J&F              : 0.5957 (N=480)
+Counterfactual J&F          : 0.5973 (N=452)
+Descriptive J&F             : 0.4942 (N=474)
+===========================================================================

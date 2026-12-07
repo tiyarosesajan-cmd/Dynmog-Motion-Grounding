@@ -1,0 +1,32 @@
+# DynMoG inference environment (Python 3.10, CUDA GPU >= 20 GB recommended)
+# Install PyTorch first for your CUDA version: https://pytorch.org/get-started/locally/
+torch
+torchvision
+
+# LLM / multimodal stack (MoRA and LITA were built against transformers 4.31)
+transformers==4.31.0
+accelerate
+bitsandbytes          # 4-bit loading of LITA-13B
+peft
+sentencepiece         # LLaMA / Vicuna tokenizer
+einops
+huggingface-hub
+
+# SeViLA localizer (BLIP-2 / Flan-T5 via LAVIS)
+salesforce-lavis
+
+# Video, vision and metrics
+opencv-python         # Farneback optical flow (K-MRG), frame I/O
+decord                # video decoding for LITA
+numpy<2
+pillow
+scikit-image
+scipy
+
+# Demo UI
+gradio>=4.29,<5
+
+# Utilities
+tqdm
+pyyaml
+requests
